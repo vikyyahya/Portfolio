@@ -9,7 +9,7 @@ Run `python3 -m http.server 8000` from this directory and visit `http://localhos
 ## Content
 
 - Introduction and technical focus
-- Selected professional projects: SIRUKIM, KoltiTrace MIS, and Interactive Housing Explorer
+- Selected professional projects: SIRUKIM, KoltiTrace MIS, and Mobile Wealth Management
 - Professional experience, technical expertise, and development approach
 - Email, GitHub, LinkedIn, and an email-based CV request
 - Light and dark themes with a header toggle, system preference detection, and saved visitor preferences
