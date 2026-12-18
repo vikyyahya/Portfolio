@@ -325,10 +325,9 @@ document.querySelector('meta[name="theme-color"]').content =
         <div class="stat-box"><div class="stat-num">Performance</div><div class="stat-label" data-i18n="stat_focus">Optimasi aplikasi</div></div>
       </div>
       <div class="stack-pills">
-        <span class="pill accent">Flutter</span><span class="pill accent">Dart</span>
-        <span class="pill teal">React Native</span><span class="pill teal">Next.js</span>
-        <span class="pill green">PHP</span><span class="pill green">PostgreSQL</span>
-        <span class="pill">Kotlin</span><span class="pill">Java</span><span class="pill">Firebase</span>
+        <span class="pill accent">Kotlin</span><span class="pill accent" title="Kotlin Multiplatform">KMP</span>
+        <span class="pill accent">Jetpack Compose</span><span class="pill green">Go</span>
+        <span class="pill teal">Next.js</span><span class="pill green">PostgreSQL</span>
       </div>
     </div>
   </div>
@@ -347,8 +346,12 @@ document.querySelector('meta[name="theme-color"]').content =
       <div class="skill-card fade-up">
         <div class="skill-icon" style="background: rgba(124,111,247,0.12);">01</div>
         <h3>Mobile Development</h3>
-        <p data-i18n="skill1_desc">Android dengan Kotlin dan Java, serta aplikasi lintas platform dengan React Native dan Flutter. Fokus pada arsitektur aplikasi, integrasi API, dan pemeliharaan aplikasi.</p>
-        <div class="stack-pills"><span class="pill accent">Flutter</span><span class="pill accent">React Native</span><span class="pill">Kotlin</span><span class="pill">Java</span></div>
+        <p data-i18n="skill1_desc">Pengembangan Android native dengan Kotlin dan Jetpack Compose, serta berbagi logika aplikasi lintas platform dengan Kotlin Multiplatform (KMP). Pengalaman tambahan dengan Java, Flutter, dan React Native.</p>
+        <div class="stack-pills">
+          <span class="pill accent">Kotlin</span><span class="pill accent">Kotlin Multiplatform</span>
+          <span class="pill accent">Jetpack Compose</span><span class="pill">Java</span>
+          <span class="pill">Flutter</span><span class="pill">React Native</span>
+        </div>
       </div>
       <div class="skill-card fade-up">
         <div class="skill-icon" style="background: rgba(45,212,191,0.1);">02</div>
@@ -359,8 +362,12 @@ document.querySelector('meta[name="theme-color"]').content =
       <div class="skill-card fade-up">
         <div class="skill-icon" style="background: rgba(74,222,128,0.09);">03</div>
         <h3>Backend & API</h3>
-        <p data-i18n="skill3_desc">Pengembangan dan pemeliharaan REST API dengan PHP dan Slim, analisis query PostgreSQL, serta perencanaan layanan baru dengan Go.</p>
-        <div class="stack-pills"><span class="pill green">PHP</span><span class="pill green">Slim</span><span class="pill green">REST API</span><span class="pill">PostgreSQL</span></div>
+        <p data-i18n="skill3_desc">Pengembangan microservices dan REST API dengan Go (Golang), serta pemodelan data dan optimasi query di PostgreSQL. Berpengalaman memelihara layanan berbasis PHP dan Slim.</p>
+        <div class="stack-pills">
+          <span class="pill green">Go (Golang)</span><span class="pill green">Microservices</span>
+          <span class="pill green">REST API</span><span class="pill">PostgreSQL</span>
+          <span class="pill">PHP</span><span class="pill">Slim</span>
+        </div>
       </div>
       <div class="skill-card fade-up">
         <div class="skill-icon" style="background: rgba(251,191,36,0.1);">04</div>
@@ -470,9 +477,9 @@ const i18n = {
     "stat_plat": "Pengembangan produk",
     "skills_title": "Keahlian Teknis",
     "skills_desc": "Kemampuan yang saya gunakan untuk membangun fitur, memelihara sistem, dan menyelesaikan masalah pada aplikasi.",
-    "skill1_desc": "Android dengan Kotlin dan Java, serta aplikasi lintas platform dengan React Native dan Flutter. Fokus pada arsitektur aplikasi, integrasi API, dan pemeliharaan aplikasi.",
+    "skill1_desc": "Pengembangan Android native dengan Kotlin dan Jetpack Compose, serta berbagi logika aplikasi lintas platform dengan Kotlin Multiplatform (KMP). Pengalaman tambahan dengan Java, Flutter, dan React Native.",
     "skill2_desc": "Antarmuka web dengan React dan Next.js, termasuk dashboard, alur layanan warga, peta interaktif, dan aplikasi kiosk.",
-    "skill3_desc": "Pengembangan dan pemeliharaan REST API dengan PHP dan Slim, analisis query PostgreSQL, serta perencanaan layanan baru dengan Go.",
+    "skill3_desc": "Pengembangan microservices dan REST API dengan Go (Golang), serta pemodelan data dan optimasi query di PostgreSQL. Berpengalaman memelihara layanan berbasis PHP dan Slim.",
     "skill4_desc": "MVVM, Clean Architecture, Repository Pattern, dan desain UI/UX di Figma. Menggunakan Git, Firebase, Docker, dan Linux dalam alur pengembangan.",
     "projects_more": "Lihat karya publik di GitHub →",
     "contact_title": "Mari Diskusikan Proyek Anda",
@@ -540,9 +547,9 @@ const i18n = {
     "stat_plat": "Product development",
     "skills_title": "Technical Expertise",
     "skills_desc": "The skills I use to build features, maintain systems, and solve application problems.",
-    "skill1_desc": "Android with Kotlin and Java, plus cross-platform apps with React Native and Flutter. Focused on application architecture, API integration, and application maintenance.",
+    "skill1_desc": "Native Android development with Kotlin and Jetpack Compose, plus shared application logic across platforms with Kotlin Multiplatform (KMP). Additional experience with Java, Flutter, and React Native.",
     "skill2_desc": "Web interfaces with React and Next.js, including dashboards, citizen-service workflows, interactive maps, and kiosk applications.",
-    "skill3_desc": "REST API development and maintenance with PHP and Slim, PostgreSQL query analysis, and planning new services with Go.",
+    "skill3_desc": "Microservices and REST API development with Go (Golang), along with data modeling and query optimization in PostgreSQL. Experienced in maintaining PHP and Slim services.",
     "skill4_desc": "MVVM, Clean Architecture, the Repository Pattern, and UI/UX design in Figma. Working with Git, Firebase, Docker, and Linux in development workflows.",
     "projects_more": "Explore public work on GitHub →",
     "contact_title": "Let’s Discuss Your Project",
